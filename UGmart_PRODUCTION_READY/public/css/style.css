@@ -1,0 +1,11 @@
+
+body{margin:0;font-family:Inter,Arial;background:#fff;color:#002147}
+.app-bar{height:64px;background:#E6EEF5;display:flex;align-items:center;justify-content:center;font-weight:700}
+.bottom-nav{position:fixed;bottom:0;width:100%;display:flex;justify-content:space-around;border-top:1px solid #E5E7EB;background:#fff}
+.bottom-nav a{padding:12px;text-decoration:none;color:#6B7280}
+.bottom-nav .active{color:#002147;font-weight:600}
+.sell-btn{background:#F2A900;border-radius:50%;width:48px;height:48px;display:flex;align-items:center;justify-content:center;margin-top:-24px}
+.message-card{padding:12px;border-bottom:1px solid #E5E7EB;cursor:pointer}
+.unread-dot{width:8px;height:8px;background:#16A34A;border-radius:50%}
+.chat-body{padding:16px;margin-bottom:64px}
+.message.sent{text-align:right}
